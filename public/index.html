@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strona Główna - Sample App</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon">🚀</span>
+            <span class="logo-text">AppCore</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Strona Główna</a></li>
+            <li><a href="#">Funkcje</a></li>
+            <li><a href="#">O nas</a></li>
+            <li><a href="#">Kontakt</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <div class="hamburger"></div>
+        </div>
+    </nav>
+
+    <main class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Nowy standard <span>aplikacji</span></h1>
+            <p class="hero-subtitle">Poznaj nowoczesny interfejs stworzony w oparciu o Node.js i minimalistyczny design. Szybko, bezpiecznie i niezawodnie.</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn btn-primary">Rozpocznij</a>
+                <a href="#" class="btn btn-secondary">Dowiedz się więcej</a>
+            </div>
+        </div>
+        
+        <div class="hero-graphics">
+            <div class="blob shape-1"></div>
+            <div class="blob shape-2"></div>
+            <div class="glass-card">
+                <h3>Wydajność</h3>
+                <div class="progress-bar"><div class="progress"></div></div>
+                <p>Nasz system gwarantuje najwyższą jakość.</p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Prosty skrypt obsługujący mobilne menu (hamburger)
+        const toggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        toggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            toggle.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
